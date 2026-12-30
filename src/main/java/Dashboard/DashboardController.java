@@ -1,5 +1,6 @@
 package Dashboard;
 
+import Utils.AppAlerts;
 import java.net.URL;
 import java.util.ResourceBundle;
 import javafx.event.ActionEvent;
@@ -46,7 +47,7 @@ public class DashboardController {
 
     private void showSuccess(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.INFORMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.INFORMATION);
 
         alert.setTitle("Success");
         alert.setHeaderText("Operation Completed");
@@ -58,7 +59,7 @@ public class DashboardController {
 
     private void showWarning(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.WARNING);
+        Alert alert = AppAlerts.create(Alert.AlertType.WARNING);
 
         alert.setTitle("Warning");
         alert.setHeaderText("Attention");
@@ -70,7 +71,7 @@ public class DashboardController {
 
     private void showError(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.ERROR);
+        Alert alert = AppAlerts.create(Alert.AlertType.ERROR);
 
         alert.setTitle("Error");
         alert.setHeaderText("Unable to Open Page");
@@ -94,10 +95,8 @@ public class DashboardController {
             Stage stage = new Stage();
 
             stage.setScene(scene);
-
-            // stage.setFullScreen(true);
-
             stage.setTitle("PropEase");
+            stage.setMaximized(true);
             stage.show();
         }
         catch(Exception e) {
@@ -145,7 +144,7 @@ public class DashboardController {
     @FXML
     void logout(ActionEvent event) {
 
-        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.CONFIRMATION);
 
         alert.setTitle("Logout");
         alert.setHeaderText("Confirm Logout");

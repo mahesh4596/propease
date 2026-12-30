@@ -8,8 +8,8 @@
 <AnchorPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Property.PropertyController" prefWidth="1160" prefHeight="780" stylesheets="@../Dashboardv/dashboard.css, @Propertyv.css">
     <ScrollPane fitToWidth="true" fitToHeight="true" styleClass="page-scroll" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0">
         <content>
-            <StackPane alignment="TOP_CENTER" minWidth="970">
-                <VBox spacing="16" styleClass="page" maxWidth="1160" minWidth="970">
+            <StackPane alignment="CENTER" minWidth="970">
+                <VBox spacing="16" styleClass="page" minWidth="970" maxHeight="-Infinity">
                     <HBox spacing="12" styleClass="hero-banner" alignment="CENTER_LEFT">
                         <VBox spacing="4">
                             <Label text="Property Listing" styleClass="page-title" fx:id="lblTitle" />

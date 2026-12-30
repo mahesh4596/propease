@@ -1,5 +1,6 @@
 package Chart;
 
+import Utils.AppAlerts;
 import java.net.URL;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -37,7 +38,7 @@ public class ChartConroller {
 
     private void showSuccess(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.INFORMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.INFORMATION);
 
         alert.setTitle("Success");
         alert.setHeaderText("Dashboard Loaded");
@@ -49,7 +50,7 @@ public class ChartConroller {
 
     private void showWarning(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.WARNING);
+        Alert alert = AppAlerts.create(Alert.AlertType.WARNING);
 
         alert.setTitle("Warning");
         alert.setHeaderText("No Data");
@@ -61,7 +62,7 @@ public class ChartConroller {
 
     private void showError(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.ERROR);
+        Alert alert = AppAlerts.create(Alert.AlertType.ERROR);
 
         alert.setTitle("Error");
         alert.setHeaderText("Dashboard Error");

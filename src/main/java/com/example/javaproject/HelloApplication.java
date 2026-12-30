@@ -30,6 +30,7 @@ public class HelloApplication extends Application {
         Scene scene = new Scene(fxmlLoader.load(), 950, 690);
         stage.setTitle("PropEase");
         stage.setScene(scene);
+        stage.setMaximized(true);
         stage.show();
     }
 }

@@ -1,5 +1,6 @@
 package Deals;
 
+import Utils.AppAlerts;
 import java.net.URL;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -148,7 +149,7 @@ public class DealsController {
 
     private void showSuccess(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.INFORMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.INFORMATION);
 
         alert.setTitle("Success");
 
@@ -161,7 +162,7 @@ public class DealsController {
 
     private void showWarning(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.WARNING);
+        Alert alert = AppAlerts.create(Alert.AlertType.WARNING);
 
         alert.setTitle("Validation");
 
@@ -174,7 +175,7 @@ public class DealsController {
 
     private void showError(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.ERROR);
+        Alert alert = AppAlerts.create(Alert.AlertType.ERROR);
 
         alert.setTitle("Error");
 
@@ -187,7 +188,7 @@ public class DealsController {
 
     private boolean confirmCancel(){
 
-        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.CONFIRMATION);
 
         alert.setTitle("Cancel Deal");
 
@@ -371,7 +372,7 @@ public class DealsController {
 
         if (!validateFields()) return;
 
-        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.CONFIRMATION);
 
         alert.setTitle("Finalize Deal");
         alert.setHeaderText("Confirm Property Deal");
@@ -509,7 +510,7 @@ public class DealsController {
 
         if (!validateFields()) return;
 
-        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.CONFIRMATION);
 
         alert.setTitle("Update Deal");
         alert.setHeaderText("Confirm Update");

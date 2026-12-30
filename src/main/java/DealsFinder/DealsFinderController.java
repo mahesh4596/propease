@@ -1,5 +1,6 @@
 package DealsFinder;
 
+import Utils.AppAlerts;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.net.URL;
@@ -91,7 +92,7 @@ public class DealsFinderController {
 
     private void showSuccess(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.INFORMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.INFORMATION);
 
         alert.setTitle("Success");
         alert.setHeaderText("Operation Completed");
@@ -103,7 +104,7 @@ public class DealsFinderController {
 
     private void showWarning(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.WARNING);
+        Alert alert = AppAlerts.create(Alert.AlertType.WARNING);
 
         alert.setTitle("Warning");
         alert.setHeaderText("Attention Required");
@@ -115,7 +116,7 @@ public class DealsFinderController {
 
     private void showError(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.ERROR);
+        Alert alert = AppAlerts.create(Alert.AlertType.ERROR);
 
         alert.setTitle("Error");
         alert.setHeaderText("Something went wrong");
@@ -132,7 +133,7 @@ public class DealsFinderController {
             return;
         }
 
-        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.CONFIRMATION);
 
         alert.setTitle("Export Excel");
         alert.setHeaderText("Export Deals Report");
@@ -223,7 +224,7 @@ public class DealsFinderController {
             return;
         }
 
-        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.CONFIRMATION);
 
         alert.setTitle("Generate PDF");
         alert.setHeaderText("Deals Report");

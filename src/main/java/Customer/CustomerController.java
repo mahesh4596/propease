@@ -1,5 +1,6 @@
 package Customer;
 
+import Utils.AppAlerts;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
@@ -82,7 +83,7 @@ public class CustomerController {
 
     private void showSuccess(String msg) {
 
-        Alert alert = new Alert(Alert.AlertType.INFORMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.INFORMATION);
 
         alert.setTitle("Success");
         alert.setHeaderText("Operation Completed");
@@ -94,7 +95,7 @@ public class CustomerController {
 
     private void showError(String msg) {
 
-        Alert alert = new Alert(Alert.AlertType.ERROR);
+        Alert alert = AppAlerts.create(Alert.AlertType.ERROR);
 
         alert.setTitle("Error");
         alert.setHeaderText("Something went wrong");
@@ -106,7 +107,7 @@ public class CustomerController {
 
     private void showWarning(String msg) {
 
-        Alert alert = new Alert(Alert.AlertType.WARNING);
+        Alert alert = AppAlerts.create(Alert.AlertType.WARNING);
 
         alert.setTitle("Warning");
         alert.setHeaderText("Validation");

@@ -1,0 +1,61 @@
+.dialog-pane {
+    -fx-background-color: white;
+    -fx-font-family: "System";
+    -fx-font-size: 14px;
+    -fx-padding: 8;
+}
+.dialog-pane > .header-panel {
+    -fx-background-color: linear-gradient(to right, #eff3ff, #f7f9ff);
+    -fx-background-radius: 15;
+    -fx-padding: 12 16;
+}
+.dialog-pane > .header-panel .label {
+    -fx-text-fill: #142d42;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+.dialog-pane > .header-panel .graphic-container {
+    -fx-padding: 0 0 0 12;
+}
+.dialog-pane > .header-panel .dialog-badge {
+    -fx-alignment: center;
+    -fx-min-width: 30;
+    -fx-min-height: 30;
+    -fx-background-radius: 15;
+    -fx-background-color: #dee5ff;
+    -fx-text-fill: #344ca9;
+}
+.dialog-pane.information .header-panel .dialog-badge {
+    -fx-background-color: #d5f3e9;
+    -fx-text-fill: #126547;
+}
+.dialog-pane.warning .header-panel .dialog-badge {
+    -fx-background-color: #fff0ce;
+    -fx-text-fill: #845100;
+}
+.dialog-pane.error .header-panel .dialog-badge {
+    -fx-background-color: #ffe3e7;
+    -fx-text-fill: #a82840;
+}
+.dialog-pane > .content.label {
+    -fx-padding: 18 16;
+    -fx-text-fill: #354e63;
+}
+.dialog-pane > .button-bar > .container { -fx-padding: 0 8 8 8; }
+.dialog-pane .button {
+    -fx-background-color: #eef2f7;
+    -fx-background-radius: 9;
+    -fx-text-fill: #354e63;
+    -fx-font-weight: bold;
+    -fx-padding: 8 17;
+    -fx-cursor: hand;
+}
+.dialog-pane .button:hover { -fx-background-color: #e0e7f0; }
+.dialog-pane .button:default {
+    -fx-background-color: #405dcd;
+    -fx-text-fill: white;
+}
+.dialog-pane .button:default:hover { -fx-background-color: #334db5; }
+.dialog-pane .button:focused {
+    -fx-effect: dropshadow(gaussian, #5d7cff, 5, 0.4, 0, 0);
+}

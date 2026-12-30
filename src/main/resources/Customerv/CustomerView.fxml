@@ -8,8 +8,8 @@
 <AnchorPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Customer.CustomerController" prefWidth="1160" prefHeight="780" stylesheets="@../Dashboardv/dashboard.css, @Customerv.css">
     <ScrollPane fitToWidth="true" fitToHeight="true" styleClass="page-scroll" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0">
         <content>
-            <StackPane alignment="TOP_CENTER" minWidth="860">
-                <VBox spacing="16" styleClass="page" maxWidth="1160" minWidth="860">
+            <StackPane alignment="CENTER" minWidth="860">
+                <VBox spacing="16" styleClass="page" minWidth="860" minHeight="-Infinity">
                     <HBox spacing="12" styleClass="hero-banner" alignment="CENTER_LEFT">
                         <VBox spacing="4">
                             <Label text="Customer Master" styleClass="page-title" fx:id="title" />
@@ -18,7 +18,7 @@
                         <Region HBox.hgrow="ALWAYS" />
                         <Label text="PropEase" styleClass="wordmark" />
                     </HBox>
-                    <VBox spacing="15" styleClass="section-card">
+                    <VBox spacing="15" styleClass="section-card" alignment="CENTER_LEFT" VBox.vgrow="ALWAYS">
                         <Label text="Contact details" styleClass="section-label" />
                         <GridPane hgap="18" vgap="14">
                             <columnConstraints>

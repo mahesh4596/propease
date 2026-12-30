@@ -9,7 +9,7 @@
     <ScrollPane fitToWidth="true" fitToHeight="true" styleClass="page-scroll" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0">
         <content>
             <StackPane alignment="TOP_CENTER" minWidth="950">
-                <VBox spacing="16" styleClass="page" maxWidth="1680" minWidth="950">
+                <VBox spacing="16" styleClass="page" minWidth="950">
                     <HBox spacing="12" styleClass="hero-banner" alignment="CENTER_LEFT">
                         <VBox spacing="4">
                             <Label text="Deals Finder" styleClass="page-title" />

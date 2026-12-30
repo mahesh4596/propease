@@ -1,5 +1,6 @@
 package BrowseCustomers;
 
+import Utils.AppAlerts;
 import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.io.FileOutputStream;
@@ -55,7 +56,7 @@ public class BrowseCustomersController {
 
     private void showSuccess(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.INFORMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.INFORMATION);
 
         alert.setTitle("Success");
         alert.setHeaderText("Operation Completed");
@@ -67,7 +68,7 @@ public class BrowseCustomersController {
 
     private void showWarning(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.WARNING);
+        Alert alert = AppAlerts.create(Alert.AlertType.WARNING);
 
         alert.setTitle("Warning");
         alert.setHeaderText("Attention");
@@ -79,7 +80,7 @@ public class BrowseCustomersController {
 
     private void showError(String msg){
 
-        Alert alert = new Alert(Alert.AlertType.ERROR);
+        Alert alert = AppAlerts.create(Alert.AlertType.ERROR);
 
         alert.setTitle("Error");
         alert.setHeaderText("Something went wrong");
@@ -96,7 +97,7 @@ public class BrowseCustomersController {
             return;
         }
 
-        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.CONFIRMATION);
         alert.setTitle("Export Excel");
         alert.setHeaderText("Export Customer Data");
         alert.setContentText("Do you want to export customer records?");
@@ -219,7 +220,7 @@ public class BrowseCustomersController {
             return;
         }
 
-        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        Alert alert = AppAlerts.create(Alert.AlertType.CONFIRMATION);
 
         alert.setTitle("Generate PDF");
         alert.setHeaderText("Customer Report");

@@ -8,8 +8,8 @@
 <AnchorPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Deals.DealsController" prefWidth="1160" prefHeight="780" stylesheets="@../Dashboardv/dashboard.css, @Dealsv.css">
     <ScrollPane fitToWidth="true" fitToHeight="true" styleClass="page-scroll" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0">
         <content>
-            <StackPane alignment="TOP_CENTER" minWidth="950">
-                <VBox spacing="16" styleClass="page" maxWidth="1160" minWidth="950">
+            <StackPane alignment="CENTER" minWidth="950">
+                <VBox spacing="16" styleClass="page" minWidth="950" minHeight="-Infinity">
                     <HBox spacing="12" styleClass="hero-banner" alignment="CENTER_LEFT">
                         <VBox spacing="4">
                             <Label text="Manage Deals" styleClass="page-title" />
@@ -18,7 +18,7 @@
                         <Region HBox.hgrow="ALWAYS" />
                         <Label text="PropEase" styleClass="wordmark" />
                     </HBox>
-                    <VBox spacing="15" styleClass="section-card">
+                    <VBox spacing="15" styleClass="section-card" alignment="CENTER_LEFT" VBox.vgrow="ALWAYS">
                         <Label text="Property and seller" styleClass="section-label" />
                         <GridPane hgap="18" vgap="14">
                             <columnConstraints>
@@ -56,7 +56,7 @@
                             </VBox>
                         </GridPane>
                     </VBox>
-                    <VBox spacing="15" styleClass="section-card">
+                    <VBox spacing="15" styleClass="section-card" alignment="CENTER_LEFT" VBox.vgrow="ALWAYS">
                         <Label text="Buyer details" styleClass="section-label" />
                         <GridPane hgap="18" vgap="14">
                             <columnConstraints>
@@ -80,7 +80,7 @@
                             </VBox>
                         </GridPane>
                     </VBox>
-                    <VBox spacing="15" styleClass="section-card">
+                    <VBox spacing="15" styleClass="section-card" alignment="CENTER_LEFT" VBox.vgrow="ALWAYS">
                         <Label text="Settlement" styleClass="section-label" />
                         <GridPane hgap="18" vgap="14">
                             <columnConstraints>
