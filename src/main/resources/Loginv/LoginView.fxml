@@ -1,121 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <?import javafx.scene.control.*?>
-<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
-<?import javafx.scene.text.Font?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.scene.chart.PieChart?>
 
-<AnchorPane prefHeight="650.0" prefWidth="950.0"
-            xmlns="http://javafx.com/javafx/26"
-            xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="Login.LoginController"
-            style="-fx-background-color: linear-gradient(to bottom right,#0F4C81,#3B82F6,#93C5FD);">
-
-    <children>
-
-        <!-- White Login Card -->
-
-        <AnchorPane layoutX="175" layoutY="70"
-                    prefHeight="510"
-                    prefWidth="600"
-                    style="-fx-background-color:white;
-                           -fx-background-radius:25;
-                           -fx-border-radius:25;
-                           -fx-effect:dropshadow(gaussian,rgba(0,0,0,0.25),25,0,0,5);">
-
-            <children>
-
-                <Label layoutX="55" layoutY="25"
-                       text="PropEase">
-
-                    <font>
-                        <Font name="System Bold" size="28"/>
-                    </font>
-
-                </Label>
-
-                <!-- Logo -->
-
-                <ImageView fx:id="profileImg"
-                           fitHeight="170"
-                           fitWidth="170"
-                           layoutX="50"
-                           layoutY="120"
-                           preserveRatio="true">
-
-                    <image>
-                        <Image url="@Login.png"/>
-                    </image>
-
-                </ImageView>
-
-
-                <Label layoutX="285"
-                       layoutY="135"
-                       text="Username"
-                       style="-fx-font-size:18;
-                              -fx-font-weight:bold;"/>
-
-                <TextField fx:id="txtUsername"
-                           layoutX="285"
-                           layoutY="170"
-                           prefHeight="42"
-                           prefWidth="250"
-                           promptText="Enter Username"
-                           style="-fx-background-radius:15;
-                                  -fx-border-radius:15;
-                                  -fx-border-color:#3B82F6;
-                                  -fx-font-size:15;"/>
-
-
-
-                <Label layoutX="285"
-                       layoutY="245"
-                       text="Password"
-                       style="-fx-font-size:18;
-                              -fx-font-weight:bold;"/>
-
-
-
-                <PasswordField fx:id="password"
-                               layoutX="285"
-                               layoutY="280"
-                               prefHeight="42"
-                               prefWidth="250"
-                               promptText="Enter Password"
-                               style="-fx-background-radius:15;
-                                      -fx-border-radius:15;
-                                      -fx-border-color:#3B82F6;
-                                      -fx-font-size:15;"/>
-
-
-
-                <Button fx:id="btnLogin"
-                        layoutX="285"
-                        layoutY="365"
-                        mnemonicParsing="false"
-                        onAction="#doLogin"
-                        prefHeight="45"
-                        prefWidth="250"
-                        text="LOGIN"
-                        style="-fx-background-color:#2563EB;
-                               -fx-text-fill:white;
-                               -fx-font-size:18;
-                               -fx-font-weight:bold;
-                               -fx-background-radius:20;
-                               -fx-cursor:hand;"/>
-
-
-                <Label layoutX="250"
-                       layoutY="450"
-                       text="© 2026 PropEase"
-                       style="-fx-text-fill:gray;
-                              -fx-font-size:12;"/>
-
-            </children>
-
-        </AnchorPane>
-
-    </children>
-
+<AnchorPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Login.LoginController" prefWidth="950" prefHeight="690" stylesheets="@../Dashboardv/dashboard.css">
+    <ScrollPane fitToWidth="true" fitToHeight="true" styleClass="page-scroll" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0">
+        <content>
+            <StackPane alignment="CENTER" minWidth="760">
+                <VBox spacing="16" styleClass="page" maxWidth="900" minWidth="760" maxHeight="-Infinity">
+                    <HBox spacing="0" styleClass="login-panel">
+                        <VBox spacing="12" styleClass="rail" prefWidth="280" minWidth="245">
+                            <HBox spacing="12" alignment="CENTER_LEFT">
+                                <SVGPath content="M1 13 L15 2 L29 13 M5 11 V28 H13 V18 H18 V28 H26 V11" styleClass="brand-mark" />
+                                <Label text="PropEase" styleClass="brand" />
+                            </HBox>
+                            <Label text="Real estate management" styleClass="rail-note" />
+                            <Region VBox.vgrow="ALWAYS" />
+                            <SVGPath styleClass="skyline" content="M0 115 H174 M6 115 V65 L38 46 V115 M16 68 V103 M26 62 V103 M38 73 H61 V115 M47 73 V24 L86 3 V115 M58 29 V62 M68 24 V104 M78 18 V104 M86 34 L106 45 V77 M93 115 V86 L126 62 L160 86 V115 M102 115 V89 L126 72 L151 89 V115 M118 115 V94 H134 V115 M118 68 V36 H143 V74 M126 45 H135 M126 54 H135" />
+                            <Label text="© 2026 PropEase" styleClass="rail-note" />
+                        </VBox>
+                        <VBox spacing="22" styleClass="sign-in" HBox.hgrow="ALWAYS">
+                            <HBox spacing="12" alignment="CENTER_LEFT">
+                                <VBox spacing="5">
+                                    <Label text="Welcome back" styleClass="page-title" />
+                                    <Label text="Sign in to PropEase" styleClass="page-subtitle" />
+                                </VBox>
+                                <Region HBox.hgrow="ALWAYS" />
+                                <ImageView fx:id="profileImg" fitHeight="76" fitWidth="76" preserveRatio="true" smooth="true">
+                                    <image>
+                                        <Image url="@Login.png" />
+                                    </image>
+                                </ImageView>
+                            </HBox>
+                            <VBox spacing="6">
+                                <Label text="Username" styleClass="field-label" />
+                                <TextField fx:id="txtUsername" promptText="Enter your username" maxWidth="Infinity" minWidth="40" prefHeight="39" />
+                            </VBox>
+                            <VBox spacing="6">
+                                <Label text="Password" styleClass="field-label" />
+                                <PasswordField fx:id="password" promptText="Enter your password" maxWidth="Infinity" minWidth="40" prefHeight="39" />
+                            </VBox>
+                            <Button fx:id="btnLogin" mnemonicParsing="false" onAction="#doLogin" text="Sign in" styleClass="primary-button" maxWidth="Infinity" prefHeight="45" />
+                        </VBox>
+                    </HBox>
+                </VBox>
+            </StackPane>
+        </content>
+    </ScrollPane>
 </AnchorPane>

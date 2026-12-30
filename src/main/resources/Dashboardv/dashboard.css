@@ -1,74 +1,121 @@
-/* ===================== ROOT ===================== */
-.root-pane {
-    -fx-background-color: #eef1f6;
+/* Shared workspace palette and typography */
+.root {
+    -ink: #142d42;
+    -muted: #506579;
+    -line: #d9e3e9;
+    -canvas: #f1f5f8;
+    -teal: #006e66;
+    -fx-font-family: "System";
+    -fx-font-size: 14px;
+    -fx-background-color: -canvas;
+    -fx-accent: -teal;
+    -fx-focus-color: #00867c;
+    -fx-faint-focus-color: rgba(0,134,124,0.16);
 }
-
-/* ===================== HEADER ===================== */
-.header-bar {
-    -fx-background-color: linear-gradient(to right, #1f2b52, #2f4380);
+.page-scroll, .page-scroll > .viewport {
+    -fx-background-color: -canvas;
+    -fx-padding: 0;
 }
-
-.title-label {
-    -fx-text-fill: #ffffff;
+.page { -fx-padding: 24 30 30 30; }
+.hero-banner { -fx-padding: 0 2 6 2; }
+.label, .radio-button { -fx-text-fill: -ink; }
+.page-title, .brand { -fx-font-size: 28px; -fx-font-weight: bold; }
+.wordmark { -fx-font-size: 19px; -fx-font-weight: bold; -fx-text-fill: -teal; }
+.page-subtitle { -fx-text-fill: -muted; }
+.section-label, .card-title { -fx-font-weight: bold; -fx-font-size: 17px; }
+.field-label { -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #354e63; }
+.section-card, .filter-card, .table-card, .dashboard-card, .action-bar, .card-button {
+    -fx-background-color: white;
+    -fx-background-radius: 11;
+    -fx-border-color: -line;
+    -fx-border-radius: 10;
+    -fx-padding: 18 22;
+    -fx-effect: dropshadow(gaussian, rgba(20,45,66,0.06), 9, 0, 0, 3);
 }
-
-.subtitle-label {
-    -fx-text-fill: #c7d0e8;
+.action-bar { -fx-padding: 14 20; }
+.photo-frame {
+    -fx-background-color: #f4f8fa;
+    -fx-border-color: #b8cbd5;
+    -fx-background-radius: 7;
+    -fx-border-radius: 7;
+    -fx-pref-width: 198;
+    -fx-pref-height: 148;
+}
+/* Inputs and keyboard navigation */
+.text-field, .combo-box, .date-picker {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #b4c5d1;
+    -fx-text-fill: -ink;
+    -fx-prompt-text-fill: #627586;
+}
+.text-field { -fx-padding: 8 11; }
+.combo-box > .list-cell { -fx-padding: 7 10; -fx-text-fill: -ink; }
+.combo-box, .radio-button, .date-picker > .arrow-button { -fx-cursor: hand; }
+.combo-box > .arrow-button, .date-picker > .arrow-button { -fx-background-color: transparent; }
+.date-picker > .text-field { -fx-border-color: transparent; -fx-background-color: transparent; }
+.text-field:hover, .combo-box:hover, .date-picker:hover { -fx-border-color: #73949e; }
+.text-field:focused, .combo-box:focused, .date-picker:focused, .modern-table:focused {
+    -fx-border-color: -teal;
+    -fx-effect: dropshadow(gaussian, rgba(0,125,113,0.26), 6, 0.35, 0, 0);
+}
+.radio-button:selected .dot { -fx-background-color: -teal; -fx-background-insets: 0; }
+/* Button roles are scoped to keep date-picker controls at their native size. */
+.primary-button, .secondary-button, .accent-button, .danger-button, .rail-button {
+    -fx-background-insets: 0;
+    -fx-background-color: white;
+    -fx-background-radius: 7;
+    -fx-border-radius: 6;
+    -fx-border-color: #b8c9d4;
+    -fx-text-fill: #234259;
+    -fx-font-weight: bold;
     -fx-font-size: 13px;
-}
-
-/* ===================== CARDS ===================== */
-.card {
-    -fx-background-color: #ffffff;
-    -fx-background-radius: 14;
-    -fx-border-radius: 14;
-    -fx-border-color: #e2e6f0;
-    -fx-border-width: 1;
-    -fx-padding: 22 12 22 12;
-    -fx-effect: dropshadow(gaussian, rgba(31,43,82,0.10), 14, 0, 0, 4);
+    -fx-padding: 9 17;
+    -fx-min-height: 39;
     -fx-cursor: hand;
 }
-
-.card:hover {
-    -fx-background-color: #f7f9ff;
-    -fx-border-color: #2f4380;
-    -fx-effect: dropshadow(gaussian, rgba(31,43,82,0.22), 18, 0, 0, 6);
-    -fx-translate-y: -3;
+.primary-button { -fx-background-color: -teal; -fx-border-color: -teal; -fx-text-fill: white; }
+.primary-button:hover { -fx-background-color: #005a55; }
+.secondary-button:hover { -fx-background-color: #eef4f8; -fx-border-color: #809aaa; }
+.accent-button { -fx-background-color: #e4f5f1; -fx-text-fill: #005c55; -fx-border-color: #a1d4ca; }
+.accent-button:hover { -fx-background-color: #c8ece5; }
+.danger-button { -fx-border-color: #e8b9bf; -fx-text-fill: #af253b; }
+.danger-button:hover { -fx-background-color: #fff0f1; -fx-border-color: #cb6674; }
+.page .button:focused, .root > .primary-button:focused {
+    -fx-border-color: #1675b9;
+    -fx-effect: dropshadow(gaussian, rgba(25,125,212,0.52), 6, 0.45, 0, 0);
 }
-
-.card-accent {
-    -fx-border-color: #f0d3d3;
+.page .button:armed, .root > .primary-button:armed { -fx-translate-y: 1; -fx-opacity: 0.82; }
+/* Dashboard and sign-in */
+.home, .login-panel {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+    -fx-effect: dropshadow(gaussian, rgba(19,49,70,0.13), 25, 0, 0, 7);
 }
-
-.card-accent:hover {
-    -fx-border-color: #c0392b;
+.rail {
+    -fx-background-color: #102f43;
+    -fx-background-radius: 15 0 0 15;
+    -fx-padding: 32 22;
 }
-
-/* ===================== BUTTONS ===================== */
+.brand { -fx-text-fill: white; }
+.brand-mark { -fx-fill: transparent; -fx-stroke: #68dfc5; -fx-stroke-width: 2.6; }
+.skyline { -fx-fill: transparent; -fx-stroke: #59999e; -fx-stroke-width: 1.4; }
+.rail-note { -fx-text-fill: #c1d7df; -fx-font-size: 13px; }
+.rail-caption { -fx-text-fill: #81dacb; -fx-font-weight: bold; -fx-font-size: 12px; }
+.rail-button { -fx-padding: 8 10; -fx-border-color: transparent; }
+.rail-button:hover { -fx-background-color: #daf4ee; }
+.workspace { -fx-padding: 32 36 38 36; }
+.workspace .section-label { -fx-text-fill: -teal; -fx-font-size: 15px; }
 .card-button {
-    -fx-background-color: #2f4380;
-    -fx-text-fill: #ffffff;
-    -fx-background-radius: 8;
-    -fx-padding: 8 22 8 22;
+    -fx-text-fill: -ink;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-background-insets: 0;
+    -fx-padding: 14 16;
     -fx-cursor: hand;
 }
-
-.card-button:hover {
-    -fx-background-color: #24326b;
-}
-
-.card-button:armed {
-    -fx-background-color: #1c2650;
-}
-
-.card-button-accent {
-    -fx-background-color: #c0392b;
-}
-
-.card-button-accent:hover {
-    -fx-background-color: #a5311f;
-}
-
-.card-button-accent:armed {
-    -fx-background-color: #862719;
-}
+.card-button:hover { -fx-border-color: #53b4a6; -fx-text-fill: -teal; }
+.sign-in { -fx-padding: 46 52 52 52; }
+.sign-in .primary-button { -fx-font-size: 15px; }
